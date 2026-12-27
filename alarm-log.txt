@@ -1,0 +1,363 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-27 11:06:14.182 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: ActivityManager
+2026-12-27 11:06:14.182 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: ActivityManager, identifier: activityManager
+2026-12-27 11:06:14.183 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: AlarmManager
+2026-12-27 11:06:14.183 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: AlarmManager, identifier: alarmManager
+2026-12-27 11:06:14.184 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: AuthorizationManager
+2026-12-27 11:06:14.184 Df mobiletimerd[2782:3073] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: AuthorizationManager, identifier: authorizationManager
+2026-12-27 11:06:14.232 Df UserEventAgent[2763:3082] [com.apple.xpc.alarm:All] Alarm module initialized.
+2026-12-27 11:06:14.303 Df mobiletimerd[2782:30c6] [com.apple.AlarmKitCore:alarmManager] Removing expired alarms
+2026-12-27 11:06:14.306 Df mobiletimerd[2782:30c6] [com.apple.AlarmKitCore:alarmManager] No events due to fire
+2026-12-27 11:07:10.484 Df remindd[2799:3b8b] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:07:20.321 Df UserEventAgent[2763:3cfa] [com.apple.xpc.alarm:All] Registering job "HDRestorableAlarmScheduler for HDProfile:00000000-0000-0000-0000-000000000000" due in 77005 seconds.
+2026-12-27 11:07:39.331 Df UserEventAgent[2763:3102] [com.apple.xpc.alarm:All] Registering job "com.apple.calaccessd.travelEngine.periodicRefreshTimer" due in 29576 seconds.
+2026-12-27 11:09:37.411 Df Singrise[6144:5d02] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:09:38.921 Df Singrise[6144:5d02] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:09:38.921 Df Singrise[6144:5d02] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:09:38.921 Df Singrise[6144:5d02] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:09:39.075 Df Singrise[6144:5d02] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:09:39.200 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:09:39.222 Df Singrise[6144:5d02] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:09:45.060 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:46.585 Df mobiletimerd[2782:3043] [com.apple.AlarmKitCore:authorizationManager] Approval for com.singrise.app to use AlarmKit
+2026-12-27 11:09:46.607 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] Stopping inactive alarms
+2026-12-27 11:09:47.592 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 5BB10586-68D4-4A09-97F3-66132421F1F2: Scheduling alarm 41A9E300-B26B-49AF-23D8-CADF237A170D
+2026-12-27 11:09:47.593 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.598 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.692 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.696 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 5BB10586-68D4-4A09-97F3-66132421F1F2: Scheduled alarm
+2026-12-27 11:09:47.706 Df UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70202 seconds.
+2026-12-27 11:09:47.721 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set clock(hour: 6, minute: 40, weekdays: Set([6, 5, 4, 2, 3])), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:47.723 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 1, ringing 0
+2026-12-27 11:09:47.778 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] 531BB58E-67D2-4589-B571-A683E7EEC9D0: Scheduling alarm 5BB0BE86-CE82-4917-2328-15A0888BF3D4
+2026-12-27 11:09:47.779 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.780 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.788 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.789 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] 531BB58E-67D2-4589-B571-A683E7EEC9D0: Scheduled alarm
+2026-12-27 11:09:47.790 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set clock(hour: 9, minute: 15, weekdays: Set([1, 7])), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:47.793 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 2, ringing 0
+2026-12-27 11:09:47.805 Df UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70202 seconds.
+2026-12-27 11:09:47.891 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 672F3542-0143-444E-8588-C6910985C080: Scheduling alarm 41A9E300-B26B-49AF-B4B7-002745B29E24
+2026-12-27 11:09:47.892 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.892 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.915 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.916 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 672F3542-0143-444E-8588-C6910985C080: Scheduled alarm
+2026-12-27 11:09:47.920 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:42:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:47.920 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 3, ringing 0
+2026-12-27 11:09:47.938 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 49E2BC5D-93D9-4841-9634-050FEE2B5DE1: Scheduling alarm 41A9E300-B26B-49AF-B3B8-829A2793BA46
+2026-12-27 11:09:47.938 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.938 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.943 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.943 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 49E2BC5D-93D9-4841-9634-050FEE2B5DE1: Scheduled alarm
+2026-12-27 11:09:47.944 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:44:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:47.945 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 4, ringing 0
+2026-12-27 11:09:47.956 E  UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1324
+2026-12-27 11:09:47.963 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] C985952F-9D23-4A15-9BDC-ACF782B8AAA5: Scheduling alarm 41A9E300-B26B-49AF-3B59-15F16EC70CC9
+2026-12-27 11:09:47.963 Df UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:47.963 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.963 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.969 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.970 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] C985952F-9D23-4A15-9BDC-ACF782B8AAA5: Scheduled alarm
+2026-12-27 11:09:47.970 Df UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:47.970 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:46:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:47.971 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 5, ringing 0
+2026-12-27 11:09:47.991 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 6416EAC5-AC6A-4665-BA4C-CC340A07A041: Scheduling alarm 41A9E300-B26B-49AF-EAA4-B70729EDDE7F
+2026-12-27 11:09:47.991 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:47.991 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:47.997 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:47.998 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:47.998 Df mobiletimerd[2782:65ab] [com.apple.AlarmKitCore:alarmManager] 6416EAC5-AC6A-4665-BA4C-CC340A07A041: Scheduled alarm
+2026-12-27 11:09:47.999 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:48:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:48.000 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 6, ringing 0
+2026-12-27 11:09:48.021 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] 8FB93945-62AE-4CB9-BE9D-0E995D7898FB: Scheduling alarm 41A9E300-B26B-49AF-32A5-166C1350AE23
+2026-12-27 11:09:48.021 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.021 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.027 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.029 Df mobiletimerd[2782:5c4d] [com.apple.AlarmKitCore:alarmManager] 8FB93945-62AE-4CB9-BE9D-0E995D7898FB: Scheduled alarm
+2026-12-27 11:09:48.030 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:50:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:48.030 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 7, ringing 0
+2026-12-27 11:09:48.059 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 285C8EC9-9361-4F32-8A95-ED508507FDB6: Scheduling alarm 41A9E300-B26B-49AF-A121-386AFC438D67
+2026-12-27 11:09:48.060 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.060 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.095 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.096 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 285C8EC9-9361-4F32-8A95-ED508507FDB6: Scheduled alarm
+2026-12-27 11:09:48.097 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:52:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:48.103 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 8, ringing 0
+2026-12-27 11:09:48.115 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 4E484250-3ADD-48DC-8C7F-DE454221B0A3: Scheduling alarm 41A9E300-B26B-49AF-8972-DB47160417AD
+2026-12-27 11:09:48.116 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.116 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.116 E  UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1328
+2026-12-27 11:09:48.122 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.122 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 4E484250-3ADD-48DC-8C7F-DE454221B0A3: Scheduled alarm
+2026-12-27 11:09:48.123 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:54:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:48.123 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 9, ringing 0
+2026-12-27 11:09:48.139 E  UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1329
+2026-12-27 11:09:48.140 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.141 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 7C35A7EC-57F7-4765-B95F-0D39DDD80DFB: Scheduling alarm 41A9E300-B26B-49AF-E840-1F003A7C68DF
+2026-12-27 11:09:48.142 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.142 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.154 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.155 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 7C35A7EC-57F7-4765-B95F-0D39DDD80DFB: Scheduled alarm
+2026-12-27 11:09:48.156 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2026-12-28 06:56:00 +0000), sound 51A6815E-0000-4000-8000-000000000002-0.caf
+2026-12-27 11:09:48.159 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 10, ringing 0
+2026-12-27 11:09:48.161 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.171 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] FC7BA7AB-8B2D-4551-834B-563E4DB5BEAC: Scheduling alarm 5BB0BE86-CE82-4917-463A-59D7AFAC30BF
+2026-12-27 11:09:48.171 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.172 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.175 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.176 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] FC7BA7AB-8B2D-4551-834B-563E4DB5BEAC: Scheduled alarm
+2026-12-27 11:09:48.176 Df UserEventAgent[2763:65c3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.176 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:17:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.177 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 11, ringing 0
+2026-12-27 11:09:48.190 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 86A7C791-4130-4FB6-B467-5384D22D97AF: Scheduling alarm 5BB0BE86-CE82-4917-B90C-AD1416B32D63
+2026-12-27 11:09:48.190 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.190 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.195 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.195 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 86A7C791-4130-4FB6-B467-5384D22D97AF: Scheduled alarm
+2026-12-27 11:09:48.195 Df UserEventAgent[2763:65d4] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.196 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:19:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.198 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 12, ringing 0
+2026-12-27 11:09:48.209 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 5F189C82-3923-4A1F-93AD-B565FAA16FBF: Scheduling alarm 5BB0BE86-CE82-4917-7102-2791D492564D
+2026-12-27 11:09:48.210 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.210 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.215 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.216 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 5F189C82-3923-4A1F-93AD-B565FAA16FBF: Scheduled alarm
+2026-12-27 11:09:48.216 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:21:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.216 Df UserEventAgent[2763:65d4] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.218 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 13, ringing 0
+2026-12-27 11:09:48.229 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 2CEC5F31-79BA-48F1-80E6-4DC6E3CB590C: Scheduling alarm 5BB0BE86-CE82-4917-090A-151406DF3C1C
+2026-12-27 11:09:48.230 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.230 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.233 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.234 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 2CEC5F31-79BA-48F1-80E6-4DC6E3CB590C: Scheduled alarm
+2026-12-27 11:09:48.234 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.234 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:23:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.235 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 14, ringing 0
+2026-12-27 11:09:48.249 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] D6EC5034-DEA7-4569-9937-A977CA207BDF: Scheduling alarm 5BB0BE86-CE82-4917-5C93-259636A85E2D
+2026-12-27 11:09:48.249 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.249 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.253 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.254 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] D6EC5034-DEA7-4569-9937-A977CA207BDF: Scheduled alarm
+2026-12-27 11:09:48.254 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:25:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.255 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 15, ringing 0
+2026-12-27 11:09:48.257 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.268 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 653D1F64-CAFF-436B-9B37-0322BFD4D74D: Scheduling alarm 5BB0BE86-CE82-4917-F40C-61B13E418F0D
+2026-12-27 11:09:48.269 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.269 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.272 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.272 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] 653D1F64-CAFF-436B-9B37-0322BFD4D74D: Scheduled alarm
+2026-12-27 11:09:48.273 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:27:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.274 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 16, ringing 0
+2026-12-27 11:09:48.275 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.287 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] A16CBF00-3384-452D-8A11-BAA759C54E60: Scheduling alarm 5BB0BE86-CE82-4917-377A-39903B008E0C
+2026-12-27 11:09:48.287 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.287 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.291 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.291 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] A16CBF00-3384-452D-8A11-BAA759C54E60: Scheduled alarm
+2026-12-27 11:09:48.292 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:29:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.293 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 17, ringing 0
+2026-12-27 11:09:48.294 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:09:48.306 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] BB860A50-E9AD-4CC2-9BD6-6E5B15979A89: Scheduling alarm 5BB0BE86-CE82-4917-4FBB-6BE9D383D2C3
+2026-12-27 11:09:48.306 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:09:48.306 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:09:48.314 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:09:48.314 Df mobiletimerd[2782:65c5] [com.apple.AlarmKitCore:alarmManager] BB860A50-E9AD-4CC2-9BD6-6E5B15979A89: Scheduled alarm
+2026-12-27 11:09:48.315 Df Singrise[6144:5d02] [com.singrise.app:alarms] Set date(2027-01-02 09:31:00 +0000), sound 51A6815E-0000-4000-8000-000000000004-0.caf
+2026-12-27 11:09:48.317 Df Singrise[6144:5d02] [com.singrise.app:alarms] iOS holds 18, ringing 0
+2026-12-27 11:09:48.317 Df UserEventAgent[2763:5928] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 70201 seconds.
+2026-12-27 11:10:02.656 Df mobiletimerd[2782:65ce] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:10:02.657 Df mobiletimerd[2782:65ce] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:10:07.964 Df Singrise[7590:6bd3] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:10:08.832 Df Singrise[7590:6bd3] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:10:08.839 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 6416EAC5-AC6A-4665-BA4C-CC340A07A041: Cancelling alarm
+2026-12-27 11:10:08.847 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 6416EAC5-AC6A-4665-BA4C-CC340A07A041: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.857 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:10:08.858 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] BB860A50-E9AD-4CC2-9BD6-6E5B15979A89: Cancelling alarm
+2026-12-27 11:10:08.859 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] BB860A50-E9AD-4CC2-9BD6-6E5B15979A89: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.870 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:10:08.871 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 4E484250-3ADD-48DC-8C7F-DE454221B0A3: Cancelling alarm
+2026-12-27 11:10:08.871 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 4E484250-3ADD-48DC-8C7F-DE454221B0A3: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.879 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:39:50 +0000
+2026-12-27 11:10:08.880 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 5BB10586-68D4-4A09-97F3-66132421F1F2: Cancelling alarm
+2026-12-27 11:10:08.880 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 5BB10586-68D4-4A09-97F3-66132421F1F2: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.883 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.885 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 531BB58E-67D2-4589-B571-A683E7EEC9D0: Cancelling alarm
+2026-12-27 11:10:08.887 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 531BB58E-67D2-4589-B571-A683E7EEC9D0: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.888 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.890 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 86A7C791-4130-4FB6-B467-5384D22D97AF: Cancelling alarm
+2026-12-27 11:10:08.891 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 86A7C791-4130-4FB6-B467-5384D22D97AF: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.892 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.893 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] D6EC5034-DEA7-4569-9937-A977CA207BDF: Cancelling alarm
+2026-12-27 11:10:08.893 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] D6EC5034-DEA7-4569-9937-A977CA207BDF: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.894 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.894 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 49E2BC5D-93D9-4841-9634-050FEE2B5DE1: Cancelling alarm
+2026-12-27 11:10:08.895 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 49E2BC5D-93D9-4841-9634-050FEE2B5DE1: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.895 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.896 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] FC7BA7AB-8B2D-4551-834B-563E4DB5BEAC: Cancelling alarm
+2026-12-27 11:10:08.896 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] FC7BA7AB-8B2D-4551-834B-563E4DB5BEAC: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.896 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.897 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 285C8EC9-9361-4F32-8A95-ED508507FDB6: Cancelling alarm
+2026-12-27 11:10:08.898 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 285C8EC9-9361-4F32-8A95-ED508507FDB6: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.898 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:41:50 +0000
+2026-12-27 11:10:08.899 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 672F3542-0143-444E-8588-C6910985C080: Cancelling alarm
+2026-12-27 11:10:08.900 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 672F3542-0143-444E-8588-C6910985C080: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.901 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:45:50 +0000
+2026-12-27 11:10:08.902 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 653D1F64-CAFF-436B-9B37-0322BFD4D74D: Cancelling alarm
+2026-12-27 11:10:08.903 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 653D1F64-CAFF-436B-9B37-0322BFD4D74D: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.903 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:45:50 +0000
+2026-12-27 11:10:08.905 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] A16CBF00-3384-452D-8A11-BAA759C54E60: Cancelling alarm
+2026-12-27 11:10:08.906 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] A16CBF00-3384-452D-8A11-BAA759C54E60: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.907 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:45:50 +0000
+2026-12-27 11:10:08.908 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 8FB93945-62AE-4CB9-BE9D-0E995D7898FB: Cancelling alarm
+2026-12-27 11:10:08.909 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] 8FB93945-62AE-4CB9-BE9D-0E995D7898FB: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.910 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:45:50 +0000
+2026-12-27 11:10:08.912 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] C985952F-9D23-4A15-9BDC-ACF782B8AAA5: Cancelling alarm
+2026-12-27 11:10:08.913 E  mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] C985952F-9D23-4A15-9BDC-ACF782B8AAA5: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.913 Df mobiletimerd[2782:6cdf] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:55:50 +0000
+2026-12-27 11:10:08.916 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 5F189C82-3923-4A1F-93AD-B565FAA16FBF: Cancelling alarm
+2026-12-27 11:10:08.919 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 5F189C82-3923-4A1F-93AD-B565FAA16FBF: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.920 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-28 06:55:50 +0000
+2026-12-27 11:10:08.922 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 7C35A7EC-57F7-4765-B95F-0D39DDD80DFB: Cancelling alarm
+2026-12-27 11:10:08.922 E  mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] 7C35A7EC-57F7-4765-B95F-0D39DDD80DFB: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.922 Df mobiletimerd[2782:6cf4] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2027-01-02 09:22:50 +0000
+2026-12-27 11:10:08.923 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 2CEC5F31-79BA-48F1-80E6-4DC6E3CB590C: Cancelling alarm
+2026-12-27 11:10:08.923 E  mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 2CEC5F31-79BA-48F1-80E6-4DC6E3CB590C: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:10:08.924 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] No events due to fire
+2026-12-27 11:10:09.243 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:10:09.530 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Scheduling alarm 1A594E35-9A9C-4A0C-08AD-CC38FD69FA7D
+2026-12-27 11:10:09.531 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.531 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.542 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.543 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Scheduled alarm
+2026-12-27 11:10:09.560 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set clock(hour: 11, minute: 11, weekdays: Set([])), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.560 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 1, ringing 0
+2026-12-27 11:10:09.595 E  UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1342
+2026-12-27 11:10:09.600 E  UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1354
+2026-12-27 11:10:09.601 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.612 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] C1499EC1-659D-4171-8648-82257640095F: Scheduling alarm 1A594E35-9A9C-4A0C-0F65-B10ADBA920D6
+2026-12-27 11:10:09.613 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.613 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.621 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.622 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] C1499EC1-659D-4171-8648-82257640095F: Scheduled alarm
+2026-12-27 11:10:09.625 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:13:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.626 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 2, ringing 0
+2026-12-27 11:10:09.627 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.670 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 8D87D6E5-278D-4E48-AE1C-D326D4446AB8: Scheduling alarm 1A594E35-9A9C-4A0C-6CBF-C4E1B47627BA
+2026-12-27 11:10:09.670 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.670 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.679 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.681 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 8D87D6E5-278D-4E48-AE1C-D326D4446AB8: Scheduled alarm
+2026-12-27 11:10:09.682 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:15:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.687 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 3, ringing 0
+2026-12-27 11:10:09.701 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.705 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] A5AE9D9B-B603-4A5D-83E6-A5F591152557: Scheduling alarm 1A594E35-9A9C-4A0C-0451-99FA50F04CFB
+2026-12-27 11:10:09.706 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.706 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.709 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.709 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] A5AE9D9B-B603-4A5D-83E6-A5F591152557: Scheduled alarm
+2026-12-27 11:10:09.709 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:17:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.710 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 4, ringing 0
+2026-12-27 11:10:09.712 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.749 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] EE5026FE-2FBB-4B45-95BC-05BFD128100D: Scheduling alarm 1A594E35-9A9C-4A0C-019C-E99BCD954401
+2026-12-27 11:10:09.750 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.750 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.753 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.753 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] EE5026FE-2FBB-4B45-95BC-05BFD128100D: Scheduled alarm
+2026-12-27 11:10:09.754 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:19:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.754 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 5, ringing 0
+2026-12-27 11:10:09.755 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.803 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 40677563-E96D-4FC2-93CA-BDFD90298F08: Scheduling alarm 1A594E35-9A9C-4A0C-9926-688578FC01E1
+2026-12-27 11:10:09.803 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.803 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.808 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.808 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 40677563-E96D-4FC2-93CA-BDFD90298F08: Scheduled alarm
+2026-12-27 11:10:09.809 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:21:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.809 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 6, ringing 0
+2026-12-27 11:10:09.828 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:09.838 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 0F5A0A5C-7010-4AC8-ADD0-A0424F590BE4: Scheduling alarm 1A594E35-9A9C-4A0C-F678-737C2A9900C5
+2026-12-27 11:10:09.839 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:09.839 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:09.843 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:09.843 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 0F5A0A5C-7010-4AC8-ADD0-A0424F590BE4: Scheduled alarm
+2026-12-27 11:10:09.844 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:23:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:09.848 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 7, ringing 0
+2026-12-27 11:10:09.858 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 40 seconds.
+2026-12-27 11:10:10.022 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] D0DFDCD1-53CB-4E6C-8F54-F5FBDAA4F566: Scheduling alarm 1A594E35-9A9C-4A0C-6E13-3075F61AAE06
+2026-12-27 11:10:10.023 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:10.023 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:10.040 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:10.042 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] D0DFDCD1-53CB-4E6C-8F54-F5FBDAA4F566: Scheduled alarm
+2026-12-27 11:10:10.053 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:25:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:10.053 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 8, ringing 0
+2026-12-27 11:10:10.078 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 5863F741-E0E0-4558-8429-D0AB44001D64: Scheduling alarm 1A594E35-9A9C-4A0C-CBC1-8783850941E0
+2026-12-27 11:10:10.078 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] Requesting permission to use AlarmKit: com.singrise.app
+2026-12-27 11:10:10.078 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:authorizationManager] State is already known: com.singrise.app: authorized
+2026-12-27 11:10:10.086 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:10:50 +0000
+2026-12-27 11:10:10.087 Df mobiletimerd[2782:6cf5] [com.apple.AlarmKitCore:alarmManager] 5863F741-E0E0-4558-8429-D0AB44001D64: Scheduled alarm
+2026-12-27 11:10:10.087 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Set date(2026-12-27 11:27:00 +0000), sound 51A6815E-0000-4000-8000-000000000001-0.caf
+2026-12-27 11:10:10.090 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 9, ringing 0
+2026-12-27 11:10:10.095 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 39 seconds.
+2026-12-27 11:10:10.107 Df UserEventAgent[2763:6cf6] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 39 seconds.
+2026-12-27 11:10:59.883 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Firing event
+2026-12-27 11:10:59.886 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Scheduled alarm is due to begin
+2026-12-27 11:11:00.144 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:activityManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Creating activity for alarm with state alerting
+2026-12-27 11:11:00.165 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:00.168 E  UserEventAgent[2763:7afd] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1389
+2026-12-27 11:11:00.213 Df mobiletimerd[2782:895a] [com.apple.activitykit:activityClient] Requesting an activity: ["Attributes type: Attributes type: AlarmAttributes<SongMeta>", "Initial opaque content description: OpaqueActivityContent(contentState: 167 bytes, staleDate: nil, relevanceScore: 1.7976931348623157e+308)", "Presentation Targets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: SceneTarget.Request.chronod(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: SceneTarget.Request(\134"com.apple.ClockAngel\134"), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: SceneTarget.Request(\134"com.apple.ClockAngel\134"), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: SceneTarget.Request.chronod(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: SceneTarget.Request.chronod(containingProcess: com.singrise.app)]", "Alert Presentation Targets: [ActivityKit.ActivityPresentationOptions.Act<…>
+2026-12-27 11:11:00.375 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 9, ringing 1
+2026-12-27 11:11:00.377 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Singing screen opened
+2026-12-27 11:11:00.388 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Quieting 1A594E35-9A9C-4A0C-08AD-CC38FD69FA7D
+2026-12-27 11:11:00.394 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Stopping alarm
+2026-12-27 11:11:00.715 Df mobiletimerd[2782:895b] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.active, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app)], alertSceneTargets: [Activity<…>
+2026-12-27 11:11:00.754 Df chronod[2829:40aa] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.active, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app)], alertSceneTargets: [Activity<…>
+2026-12-27 11:11:00.791 Df mobiletimerd[2782:895a] [com.apple.AlarmKitCore:activityManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Created activity 202F75C5-CE47-4D31-A3DC-41C0C6F3EA37
+2026-12-27 11:11:00.806 Df mobiletimerd[2782:895a] [com.apple.AlarmKitCore:daemon] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Requesting alarm alert
+2026-12-27 11:11:00.851 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:activityManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A:202F75C5-CE47-4D31-A3DC-41C0C6F3EA37: Cancelling activity
+2026-12-27 11:11:00.851 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:daemon] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Dismissing alert
+2026-12-27 11:11:00.899 Df chronod[2829:40aa] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.dismissed, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app)], alertSceneTargets: [Activ<…>
+2026-12-27 11:11:00.961 Df mobiletimerd[2782:895b] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.dismissed, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app)], alertSceneTargets: [Activ<…>
+2026-12-27 11:11:01.020 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:activityManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A:202F75C5-CE47-4D31-A3DC-41C0C6F3EA37: Cancelled activity
+2026-12-27 11:11:01.020 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Removing alarm as it will never fire again
+2026-12-27 11:11:01.020 Df mobiletimerd[2782:7b7b] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:01.025 Df mobiletimerd[2782:895b] [com.apple.AlarmKitCore:activityManager] ActivityManager detected unmapped activity 202F75C5-CE47-4D31-A3DC-41C0C6F3EA37 for alarm 645B6D09-2C87-49EF-9E8F-C8711A67CA0A
+2026-12-27 11:11:01.028 Df mobiletimerd[2782:895b] [com.apple.AlarmKitCore:activityManager] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A:202F75C5-CE47-4D31-A3DC-41C0C6F3EA37: Activity was cancelled by the server
+2026-12-27 11:11:01.029 Df mobiletimerd[2782:895b] [com.apple.AlarmKitCore:daemon] 645B6D09-2C87-49EF-9E8F-C8711A67CA0A: Dismissing alert
+2026-12-27 11:11:01.247 Df SpringBoard[2765:3ef5] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.active, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel], alertSceneTargets: [Activity<…>
+2026-12-27 11:11:01.250 Df SpringBoard[2765:3ef5] [com.apple.activitykit:outputClient] Sending activity changes: ["202F75C5-CE47-4D31-A3DC-41C0C6F3EA37": ActivityKit.SubscribedActivity(identifier: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", state: ActivityKit.ActivityState.dismissed, descriptor: ActivityKit.ActivityDescriptor(id: "202F75C5-CE47-4D31-A3DC-41C0C6F3EA37", attributesType: Attributes type: AlarmAttributes<SongMeta>, attributesData: 2754 bytes, requester: com.apple.mobiletimerd, sceneTargets: [ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.fullScreen: com.apple.ClockAngel, ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.lockscreen: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.systemAperture: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.ambient: widget(containingProcess: com.singrise.app), ActivityKit.ActivityPresentationOptions.ActivityPresentationDestination.banner: com.apple.ClockAngel], alertSceneTargets: [Activ<…>
+2026-12-27 11:11:01.348 Df UserEventAgent[2763:73b3] [com.apple.xpc.alarm:All] Registering job "SequencingTaskScheduler" due in 108 seconds.
+2026-12-27 11:11:02.574 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 8, ringing 0
+2026-12-27 11:11:14.348 Df Singrise[7590:6bd3] [com.singrise.app:alarms] Sung off
+2026-12-27 11:11:14.513 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] EE5026FE-2FBB-4B45-95BC-05BFD128100D: Cancelling alarm
+2026-12-27 11:11:14.535 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] EE5026FE-2FBB-4B45-95BC-05BFD128100D: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.536 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.540 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 8D87D6E5-278D-4E48-AE1C-D326D4446AB8: Cancelling alarm
+2026-12-27 11:11:14.542 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 8D87D6E5-278D-4E48-AE1C-D326D4446AB8: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.543 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.544 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] D0DFDCD1-53CB-4E6C-8F54-F5FBDAA4F566: Cancelling alarm
+2026-12-27 11:11:14.544 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] D0DFDCD1-53CB-4E6C-8F54-F5FBDAA4F566: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.545 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.547 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 5863F741-E0E0-4558-8429-D0AB44001D64: Cancelling alarm
+2026-12-27 11:11:14.548 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 5863F741-E0E0-4558-8429-D0AB44001D64: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.548 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.550 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 40677563-E96D-4FC2-93CA-BDFD90298F08: Cancelling alarm
+2026-12-27 11:11:14.550 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 40677563-E96D-4FC2-93CA-BDFD90298F08: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.550 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.551 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 0F5A0A5C-7010-4AC8-ADD0-A0424F590BE4: Cancelling alarm
+2026-12-27 11:11:14.552 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] 0F5A0A5C-7010-4AC8-ADD0-A0424F590BE4: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.553 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.556 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] A5AE9D9B-B603-4A5D-83E6-A5F591152557: Cancelling alarm
+2026-12-27 11:11:14.556 E  mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] A5AE9D9B-B603-4A5D-83E6-A5F591152557: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.557 Df mobiletimerd[2782:895c] [com.apple.AlarmKitCore:alarmManager] Next wake date is 2026-12-27 11:12:50 +0000
+2026-12-27 11:11:14.559 Df mobiletimerd[2782:8955] [com.apple.AlarmKitCore:alarmManager] C1499EC1-659D-4171-8648-82257640095F: Cancelling alarm
+2026-12-27 11:11:14.560 E  mobiletimerd[2782:8955] [com.apple.AlarmKitCore:alarmManager] C1499EC1-659D-4171-8648-82257640095F: Failed to cancel activity for alarm: AlarmKitCore.ActivityManager.ActivityManagerError.unknownAlarm
+2026-12-27 11:11:14.561 Df mobiletimerd[2782:8955] [com.apple.AlarmKitCore:alarmManager] No events due to fire
+2026-12-27 11:11:14.571 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 3, ringing 0
+2026-12-27 11:11:14.579 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 2, ringing 0
+2026-12-27 11:11:14.582 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 1, ringing 0
+2026-12-27 11:11:14.591 Df Singrise[7590:6bd3] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:11:14.829 E  UserEventAgent[2763:73b3] [com.apple.xpc.alarm:All] Failed to get event name for alarm registration with token 1396
+2026-12-27 11:13:52.381 Df UserEventAgent[2763:d3ac] [com.apple.xpc.alarm:All] Registering job "com.apple.calaccessd.alarmEngine.alarm.name" due in 1295999 seconds.
+2026-12-27 11:13:52.928 Df UserEventAgent[2763:d3ac] [com.apple.xpc.alarm:All] Registering job "com.apple.calaccessd.alarmEngine.alarm.name" due in 1295999 seconds.
+2026-12-27 11:15:39.924 Df mobiletimerd[2782:fd02] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:15:39.924 Df mobiletimerd[2782:1024f] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:15:50.851 Df log[24321:0] [com.apple.log:] log run noninteractively, parent: 2759 (launchd_sim), args: 'log' 'show' '--last' '25m' '--style' 'compact' '--predicate' 'process == "Singrise" AND subsystem == "com.singrise.app" OR subsystem CONTAINS[c] "alarm" OR process CONTAINS[c] "alarm" OR (eventM

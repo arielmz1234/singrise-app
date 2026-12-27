@@ -1,0 +1,35 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8AE78EEB-4FA1-45F8-B224-9DD122CDDA18",
+        "deviceName" : "iPhone 17",
+        "exportedFileName" : "94A2F19A-0DF8-4EE8-A51A-D1D0FA11530D.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "ring-won_0_70526E64-0A5F-4B02-9393-16766A2F88B4.png",
+        "timestamp" : 1798369878.26
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8AE78EEB-4FA1-45F8-B224-9DD122CDDA18",
+        "deviceName" : "iPhone 17",
+        "exportedFileName" : "55FEC95F-E6D6-42F1-AB6C-D28860D28C1C.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "ring-armed_0_197CE2EF-874B-4514-807B-C6D17E8F5F8B.png",
+        "timestamp" : 1798369811.718
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "8AE78EEB-4FA1-45F8-B224-9DD122CDDA18",
+        "deviceName" : "iPhone 17",
+        "exportedFileName" : "35316EF8-384C-47C9-814C-3179353C9F7E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "setup_0_AB92D50B-CDA4-4638-9D4D-206A28A86519.png",
+        "timestamp" : 1798369784.907
+      }
+    ],
+    "testIdentifier" : "RingTests/testRingsThenSingingStopsItForGood()",
+    "testIdentifierURL" : "test://com.apple.xcode/Singrise/SingriseUITests/RingTests/testRingsThenSingingStopsItForGood"
+  }
+]
