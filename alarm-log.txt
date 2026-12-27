@@ -1,0 +1,54 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-27 11:00:43.217 Df UserEventAgent[2512:2de9] [com.apple.xpc.alarm:All] Alarm module initialized.
+2026-12-27 11:00:43.509 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: ActivityManager
+2026-12-27 11:00:43.510 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: ActivityManager, identifier: activityManager
+2026-12-27 11:00:43.510 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: AlarmManager
+2026-12-27 11:00:43.510 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: AlarmManager, identifier: alarmManager
+2026-12-27 11:00:43.510 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] StateCaptureEntry created with title: AuthorizationManager
+2026-12-27 11:00:43.511 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:stateCapture] [state-capture] added StateCaptureItem with title: AuthorizationManager, identifier: authorizationManager
+2026-12-27 11:00:43.883 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:alarmManager] Removing expired alarms
+2026-12-27 11:00:43.884 Df mobiletimerd[2531:2e36] [com.apple.AlarmKitCore:alarmManager] No events due to fire
+2026-12-27 11:01:18.513 Df remindd[2549:3329] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:01:43.235 Df UserEventAgent[2512:2dea] [com.apple.xpc.alarm:All] Registering job "com.apple.calaccessd.travelEngine.periodicRefreshTimer" due in 29572 seconds.
+2026-12-27 11:02:09.301 Df UserEventAgent[2512:3647] [com.apple.xpc.alarm:All] Registering job "HDRestorableAlarmScheduler for HDProfile:00000000-0000-0000-0000-000000000000" due in 78799 seconds.
+2026-12-27 11:02:36.599 Df Singrise[4502:4ae1] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:02:37.482 Df Singrise[4502:4ae1] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:02:37.489 Df Singrise[4502:4ae1] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:02:37.500 Df Singrise[4502:4ae1] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:02:50.004 Df mobiletimerd[2531:4a65] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:02:50.005 Df mobiletimerd[2531:48ef] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:03:00.170 Df Singrise[5505:55a1] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:03:00.733 Df Singrise[5505:55a1] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:03:00.803 Df Singrise[5505:55a1] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:03:00.816 Df Singrise[5505:55a1] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:03:03.085 Df mobiletimerd[2531:5197] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:03:03.087 Df mobiletimerd[2531:4a65] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:03:05.729 Df Singrise[5518:5657] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:03:06.769 Df Singrise[5518:5657] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:03:06.865 Df Singrise[5518:5657] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:03:06.902 Df Singrise[5518:5657] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:03:06.969 Df Singrise[5518:5657] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:03:09.462 Df mobiletimerd[2531:5197] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:03:09.462 Df mobiletimerd[2531:4a65] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:03:12.014 Df Singrise[6291:5d23] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:03:12.420 Df Singrise[6291:5d23] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:03:12.458 Df Singrise[6291:5d23] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:03:12.465 Df Singrise[6291:5d23] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:03:50.729 Df mobiletimerd[2531:6d2b] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:03:50.730 Df mobiletimerd[2531:6ee4] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:03:53.695 Df Singrise[7799:6f20] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:03:54.109 Df Singrise[7799:6f20] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:03:54.175 Df Singrise[7799:6f20] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:03:54.184 Df Singrise[7799:6f20] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:04:32.463 Df mobiletimerd[2531:2e44] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:04:32.465 Df mobiletimerd[2531:838c] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:04:38.708 Df Singrise[9904:8809] [com.apple.AlarmKit:authorization] Activated connection
+2026-12-27 11:04:39.513 Df Singrise[9904:8809] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:04:39.514 Df Singrise[9904:8809] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:04:39.514 Df Singrise[9904:8809] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:04:39.667 Df Singrise[9904:8809] [com.apple.AlarmKit:client] Activated connection
+2026-12-27 11:04:39.690 Df Singrise[9904:8809] [com.singrise.app:alarms] iOS holds 0, ringing 0
+2026-12-27 11:04:39.752 Df Singrise[9904:8809] [com.singrise.app:alarms] Not allowed to set alarms
+2026-12-27 11:04:54.570 Df mobiletimerd[2531:7e6e] [com.apple.AlarmKitCore:authorizationServer] Connection invalidated
+2026-12-27 11:04:54.570 Df mobiletimerd[2531:7e6e] [com.apple.AlarmKitCore:alarmServer] Connection invalidated
+2026-12-27 11:05:00.643 Df log[11065:0] [com.apple.log:] log run noninteractively, parent: 2506 (launchd_sim), args: 'log' 'show' '--last' '25m' '--style' 'compact' '--predicate' 'process == "Singrise" AND subsystem == "com.singrise.app" OR subsystem CONTAINS[c] "alarm" OR process CONTAINS[c] "alarm" OR (eventM
