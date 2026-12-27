@@ -1,0 +1,497 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Singrise.xcodeproj -scheme Singrise -derivedDataPath build/dd -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -resultBundlePath build/result.xcresult "-only-testing:SingriseUITests/RingTests/testLeavingWithoutSingingRingsAgain"
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  SingCore: /Users/runner/work/singrise-app/singrise-app/Packages/SingCore
+
+Writing result bundle at path:
+	/Users/runner/work/singrise-app/singrise-app/build/result.xcresult
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-27 11:08:34.380526+0000 SingriseUITests-Runner[17097:51010] [Default] Running tests...
+2026-12-27 11:08:34.444269+0000 SingriseUITests-Runner[17097:51425] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-27 11:08:34.488946+0000 SingriseUITests-Runner[17097:51425] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'Selected tests' started at 2026-12-27 11:08:57.235.
+Test Suite 'SingriseUITests.xctest' started at 2026-12-27 11:08:57.237.
+Test Suite 'RingTests' started at 2026-12-27 11:08:57.237.
+Test Case '-[SingriseUITests.RingTests testLeavingWithoutSingingRingsAgain]' started.
+    t =     0.00s Start Test at 2026-12-27 11:08:57.238
+    t =     1.02s Set Up
+    t =     1.03s Open com.singrise.app
+2026-12-27 11:09:02.385 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 11:09:02.385 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     1.04s     Launch com.singrise.app
+    t =    14.92s         Setting up automation session
+    t =    16.22s         Wait for com.singrise.app to idle
+    t =    20.14s Waiting 20.0s for "new-alarm" Button to exist
+    t =    21.15s     Checking `Expect predicate `existsNoRetry == 1` for object "new-alarm" Button`
+    t =    21.15s         Checking existence of `"new-alarm" Button`
+    t =    21.25s Waiting 5.0s for "setup" Button to exist
+    t =    22.27s     Checking `Expect predicate `existsNoRetry == 1` for object "setup" Button`
+    t =    22.27s         Checking existence of `"setup" Button`
+    t =    22.29s Tap "setup" Button
+    t =    22.30s     Wait for com.singrise.app to idle
+    t =    22.30s     Find the "setup" Button
+    t =    22.34s     Check for interrupting elements affecting "setup" Button
+    t =    22.40s     Synthesize event
+    t =    22.83s     Wait for com.singrise.app to idle
+    t =    23.36s Waiting 5.0s for "allow" Button to exist
+    t =    24.40s     Checking `Expect predicate `existsNoRetry == 1` for object "allow" Button`
+    t =    24.40s         Checking existence of `"allow" Button`
+    t =    24.62s Added attachment named 'setup'
+    t =    24.62s Tap "allow" Button
+    t =    24.62s     Wait for com.singrise.app to idle
+    t =    24.62s     Find the "allow" Button
+    t =    24.66s     Check for interrupting elements affecting "allow" Button
+    t =    24.70s     Synthesize event
+    t =    25.00s     Wait for com.singrise.app to idle
+    t =    25.02s Waiting 6.0s for Button (First Match) to exist
+    t =    26.07s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    26.07s         Checking existence of `Button (First Match)`
+    t =    26.23s Tap Button (First Match)
+    t =    26.23s     Wait for com.apple.springboard to idle
+    t =    26.23s     Find the Button (First Match)
+    t =    26.28s     Check for interrupting elements affecting "Allow" Button
+    t =    26.36s     Synthesize event
+    t =    26.65s     Wait for com.apple.springboard to idle
+    t =    27.98s Waiting 6.0s for Button (First Match) to exist
+    t =    29.00s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    29.00s         Checking existence of `Button (First Match)`
+    t =    29.06s Tap Button (First Match)
+    t =    29.06s     Wait for com.apple.springboard to idle
+    t =    29.07s     Find the Button (First Match)
+    t =    29.12s     Check for interrupting elements affecting "Allow" Button
+    t =    29.18s     Synthesize event
+    t =    29.48s     Wait for com.apple.springboard to idle
+    t =    30.78s Waiting 6.0s for Button (First Match) to exist
+    t =    31.83s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    31.83s         Checking existence of `Button (First Match)`
+    t =    31.88s Tap Button (First Match)
+    t =    31.88s     Wait for com.apple.springboard to idle
+    t =    31.89s     Find the Button (First Match)
+    t =    31.95s     Check for interrupting elements affecting "Allow" Button
+    t =    32.04s     Synthesize event
+    t =    32.34s     Wait for com.apple.springboard to idle
+    t =    33.70s Waiting 6.0s for Button (First Match) to exist
+    t =    34.74s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    34.74s         Checking existence of `Button (First Match)`
+    t =    34.80s Tap Button (First Match)
+    t =    34.80s     Wait for com.apple.springboard to idle
+    t =    34.81s     Find the Button (First Match)
+    t =    34.87s     Check for interrupting elements affecting "Allow" Button
+    t =    34.93s     Synthesize event
+    t =    35.24s     Wait for com.apple.springboard to idle
+    t =    36.57s Waiting 6.0s for Button (First Match) to exist
+    t =    37.62s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    37.62s         Checking existence of `Button (First Match)`
+    t =    37.76s         Capturing element debug description
+    t =    38.60s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    38.60s         Checking existence of `Button (First Match)`
+    t =    38.71s         Capturing element debug description
+    t =    39.58s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    39.58s         Checking existence of `Button (First Match)`
+    t =    39.75s         Capturing element debug description
+    t =    40.58s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    40.58s         Checking existence of `Button (First Match)`
+    t =    40.71s         Capturing element debug description
+    t =    41.58s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    41.58s         Checking existence of `Button (First Match)`
+    t =    41.73s         Capturing element debug description
+    t =    42.58s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    42.58s         Checking existence of `Button (First Match)`
+    t =    42.75s         Capturing element debug description
+    t =    42.86s     Checking existence of `Button (First Match)`
+    t =    42.98s Collecting debug information to assist test failure triage
+    t =    42.98s     Requesting snapshot of accessibility hierarchy for app with pid 2230
+    t =    43.12s Terminate com.singrise.app:17681
+    t =    45.16s Open com.singrise.app
+    t =    45.16s     Launch com.singrise.app
+2026-12-27 11:09:42.411 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 11:09:42.411 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =    46.13s         Setting up automation session
+    t =    49.26s         Wait for com.singrise.app to idle
+    t =    51.74s Waiting 20.0s for "new-alarm" Button to exist
+    t =    52.76s     Checking `Expect predicate `existsNoRetry == 1` for object "new-alarm" Button`
+    t =    52.76s         Checking existence of `"new-alarm" Button`
+    t =    53.13s Added attachment named 'ring-armed'
+    t =    53.13s Waiting 110.0s for "sing-now" Button to exist
+    t =    54.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    54.16s         Checking existence of `"sing-now" Button`
+    t =    54.27s         Capturing element debug description
+    t =    55.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    55.20s         Checking existence of `"sing-now" Button`
+    t =    55.29s         Capturing element debug description
+    t =    56.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    56.14s         Checking existence of `"sing-now" Button`
+    t =    56.24s         Capturing element debug description
+    t =    57.18s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    57.18s         Checking existence of `"sing-now" Button`
+    t =    57.43s         Capturing element debug description
+    t =    58.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    58.14s         Checking existence of `"sing-now" Button`
+    t =    58.19s         Capturing element debug description
+    t =    59.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    59.14s         Checking existence of `"sing-now" Button`
+    t =    59.19s         Capturing element debug description
+    t =    60.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    60.14s         Checking existence of `"sing-now" Button`
+    t =    60.18s         Capturing element debug description
+    t =    61.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    61.14s         Checking existence of `"sing-now" Button`
+    t =    61.17s         Capturing element debug description
+    t =    62.19s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    62.19s         Checking existence of `"sing-now" Button`
+    t =    62.25s         Capturing element debug description
+    t =    63.22s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    63.22s         Checking existence of `"sing-now" Button`
+    t =    63.30s         Capturing element debug description
+    t =    64.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    64.14s         Checking existence of `"sing-now" Button`
+    t =    64.17s         Capturing element debug description
+    t =    65.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    65.14s         Checking existence of `"sing-now" Button`
+    t =    65.19s         Capturing element debug description
+    t =    66.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    66.14s         Checking existence of `"sing-now" Button`
+    t =    66.38s         Capturing element debug description
+    t =    67.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    67.21s         Checking existence of `"sing-now" Button`
+    t =    67.57s         Capturing element debug description
+    t =    68.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    68.14s         Checking existence of `"sing-now" Button`
+    t =    68.18s         Capturing element debug description
+    t =    69.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    69.13s         Checking existence of `"sing-now" Button`
+    t =    69.17s         Capturing element debug description
+    t =    70.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    70.14s         Checking existence of `"sing-now" Button`
+    t =    70.17s         Capturing element debug description
+    t =    71.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    71.14s         Checking existence of `"sing-now" Button`
+    t =    71.17s         Capturing element debug description
+    t =    72.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    72.16s         Checking existence of `"sing-now" Button`
+    t =    72.21s         Capturing element debug description
+    t =    73.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    73.14s         Checking existence of `"sing-now" Button`
+    t =    73.23s         Capturing element debug description
+    t =    74.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    74.14s         Checking existence of `"sing-now" Button`
+    t =    74.18s         Capturing element debug description
+    t =    75.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    75.14s         Checking existence of `"sing-now" Button`
+    t =    75.22s         Capturing element debug description
+    t =    76.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    76.14s         Checking existence of `"sing-now" Button`
+    t =    76.17s         Capturing element debug description
+    t =    77.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    77.14s         Checking existence of `"sing-now" Button`
+    t =    77.17s         Capturing element debug description
+    t =    78.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    78.14s         Checking existence of `"sing-now" Button`
+    t =    78.37s         Capturing element debug description
+    t =    79.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    79.14s         Checking existence of `"sing-now" Button`
+    t =    79.29s         Capturing element debug description
+    t =    80.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    80.14s         Checking existence of `"sing-now" Button`
+    t =    80.20s         Capturing element debug description
+    t =    81.15s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    81.15s         Checking existence of `"sing-now" Button`
+    t =    81.21s         Capturing element debug description
+    t =    82.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    82.16s         Checking existence of `"sing-now" Button`
+    t =    82.24s         Capturing element debug description
+    t =    83.19s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    83.19s         Checking existence of `"sing-now" Button`
+    t =    83.31s         Capturing element debug description
+    t =    84.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    84.16s         Checking existence of `"sing-now" Button`
+    t =    84.22s         Capturing element debug description
+    t =    85.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    85.14s         Checking existence of `"sing-now" Button`
+    t =    85.88s         Capturing element debug description
+    t =    86.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    86.20s         Checking existence of `"sing-now" Button`
+    t =    86.57s         Capturing element debug description
+    t =    87.21s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    87.21s         Checking existence of `"sing-now" Button`
+    t =    87.24s         Capturing element debug description
+    t =    88.21s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    88.21s         Checking existence of `"sing-now" Button`
+    t =    88.26s         Capturing element debug description
+    t =    89.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    89.20s         Checking existence of `"sing-now" Button`
+    t =    89.25s         Capturing element debug description
+    t =    90.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    90.17s         Checking existence of `"sing-now" Button`
+    t =    90.19s         Capturing element debug description
+    t =    91.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    91.14s         Checking existence of `"sing-now" Button`
+    t =    91.16s         Capturing element debug description
+    t =    92.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    92.14s         Checking existence of `"sing-now" Button`
+    t =    92.19s         Capturing element debug description
+    t =    93.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    93.14s         Checking existence of `"sing-now" Button`
+    t =    93.16s         Capturing element debug description
+    t =    94.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    94.20s         Checking existence of `"sing-now" Button`
+    t =    94.25s         Capturing element debug description
+    t =    95.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    95.16s         Checking existence of `"sing-now" Button`
+    t =    95.20s         Capturing element debug description
+    t =    96.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    96.14s         Checking existence of `"sing-now" Button`
+    t =    96.16s         Capturing element debug description
+    t =    97.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    97.14s         Checking existence of `"sing-now" Button`
+    t =    97.16s         Capturing element debug description
+    t =    98.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    98.20s         Checking existence of `"sing-now" Button`
+    t =    98.24s         Capturing element debug description
+    t =    99.15s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =    99.15s         Checking existence of `"sing-now" Button`
+    t =    99.18s         Capturing element debug description
+    t =   100.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   100.14s         Checking existence of `"sing-now" Button`
+    t =   100.17s         Capturing element debug description
+    t =   101.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   101.14s         Checking existence of `"sing-now" Button`
+    t =   101.19s         Capturing element debug description
+    t =   102.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   102.14s         Checking existence of `"sing-now" Button`
+    t =   102.17s         Capturing element debug description
+    t =   103.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   103.14s         Checking existence of `"sing-now" Button`
+    t =   103.16s         Capturing element debug description
+    t =   104.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   104.14s         Checking existence of `"sing-now" Button`
+    t =   104.16s         Capturing element debug description
+    t =   105.22s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   105.22s         Checking existence of `"sing-now" Button`
+    t =   105.28s         Capturing element debug description
+    t =   106.22s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   106.22s         Checking existence of `"sing-now" Button`
+    t =   106.24s         Capturing element debug description
+    t =   107.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   107.16s         Checking existence of `"sing-now" Button`
+    t =   107.23s         Capturing element debug description
+    t =   108.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   108.16s         Checking existence of `"sing-now" Button`
+    t =   108.19s         Capturing element debug description
+    t =   109.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   109.14s         Checking existence of `"sing-now" Button`
+    t =   109.18s         Capturing element debug description
+    t =   110.22s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   110.22s         Checking existence of `"sing-now" Button`
+    t =   110.26s         Capturing element debug description
+    t =   111.20s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   111.20s         Checking existence of `"sing-now" Button`
+    t =   111.23s         Capturing element debug description
+    t =   112.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   112.16s         Checking existence of `"sing-now" Button`
+    t =   112.23s         Capturing element debug description
+    t =   113.15s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   113.15s         Checking existence of `"sing-now" Button`
+    t =   113.18s         Capturing element debug description
+    t =   114.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   114.13s         Checking existence of `"sing-now" Button`
+    t =   114.18s         Capturing element debug description
+    t =   115.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   115.14s         Checking existence of `"sing-now" Button`
+    t =   115.20s         Capturing element debug description
+    t =   116.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   116.14s         Checking existence of `"sing-now" Button`
+    t =   116.32s         Capturing element debug description
+    t =   117.26s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   117.26s         Checking existence of `"sing-now" Button`
+    t =   117.56s         Capturing element debug description
+    t =   118.21s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   118.21s         Checking existence of `"sing-now" Button`
+    t =   118.23s         Capturing element debug description
+    t =   119.16s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   119.16s         Checking existence of `"sing-now" Button`
+    t =   119.18s         Capturing element debug description
+    t =   120.13s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   120.13s         Checking existence of `"sing-now" Button`
+    t =   120.15s         Capturing element debug description
+    t =   121.23s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   121.23s         Checking existence of `"sing-now" Button`
+    t =   121.32s         Capturing element debug description
+    t =   122.15s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   122.15s         Checking existence of `"sing-now" Button`
+    t =   122.22s         Capturing element debug description
+    t =   123.14s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   123.14s         Checking existence of `"sing-now" Button`
+    t =   123.88s         Capturing element debug description
+    t =   124.22s     Checking `Expect predicate `existsNoRetry == 1` for object "sing-now" Button`
+    t =   124.23s         Checking existence of `"sing-now" Button`
+    t =   126.90s Terminate com.singrise.app:18932
+2026-12-27 11:13:07.303030+0000 SingriseUITests-Runner[17097:78381] [XPCErrors] [C:1] Error received: Connection interrupted.
+    t =   255.99s Open com.singrise.app
+    t =   256.00s     Launch com.singrise.app
+    t =   256.01s         Interface orientation changed to Portrait
+    t =   256.03s         Interface orientation changed to Portrait
+    t =   256.16s         Interface orientation changed to Portrait
+2026-12-27 11:13:25.540 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-27 11:13:25.540 xcodebuild[3116:14514] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-27 11:13:48.413 xcodebuild[3116:56139]  iOSSimulator: 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18: Failed to launch app with identifier: com.singrise.app and options: {
+    "activate_suspended" = 0;
+    arguments =     (
+    );
+    binpref = arm64;
+    environment =     {
+        "APP_DISTRIBUTOR_ID_OVERRIDE" = "com.apple.AppStore";
+        "CA_ASSERT_MAIN_THREAD_TRANSACTIONS" = 0;
+        "CA_DEBUG_TRANSACTIONS" = 0;
+        "DYLD_FRAMEWORK_PATH" = "/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator:/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator/PackageFrameworks";
+        "DYLD_INSERT_LIBRARIES" = "/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/usr/lib/libMainThreadChecker.dylib:/usr/lib/libRPAC.dylib:/usr/lib/libRPAC.dylib";
+        "DYLD_LIBRARY_PATH" = "/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator";
+        "LLVM_PROFILE_FILE" = "/dev/null";
+        NSUnbufferedIO = YES;
+        "OS_ACTIVITY_DT_MODE" = YES;
+        "OS_ACTIVITY_MODE" = info;
+        "PERFC_ENABLE_EXTENDED_DIAGNOSTIC_FORMAT" = 1;
+        "PERFC_ENABLE_PROFILE_MODE" = 1;
+        "PERFC_RESET_INSERT_LIBRARIES" = 1;
+        "PERFC_SUPPRESS_SYSTEM_REPORTS" = 1;
+        "SWIFT_BACKTRACE" = "enable=no";
+        TERM = dumb;
+        "XCODE_SCHEME_NAME" = Singrise;
+        "__XCODE_BUILT_PRODUCTS_DIR_PATHS" = "/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator";
+        "__XPC_DYLD_FRAMEWORK_PATH" = "/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator";
+        "__XPC_DYLD_LIBRARY_PATH" = "/Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator";
+        "__XPC_LLVM_PROFILE_FILE" = "/dev/null";
+    };
+    stderr = "/dev/ttys001";
+    stdout = "/dev/ttys001";
+    "terminate_running_process" = 1;
+    "wait_for_debugger" = 1;
+} (error = Error Domain=NSPOSIXErrorDomain Code=64 "Host is down" UserInfo={BSErrorCodeDescription=host down, NSUnderlyingError=0x97a30b180 {Error Domain=NSPOSIXErrorDomain Code=64 "Host is down" UserInfo={NSLocalizedFailure=The request to terminate "com.singrise.app" failed., NSLocalizedFailureReason=The system shell (SpringBoard:2230) probably crashed., BSErrorCodeDescription=host down}}, NSLocalizedDescription=Simulator device failed to launch com.singrise.app., NSLocalizedFailure=The request to terminate "com.singrise.app" failed., SimCallingSelector=launchApplicationWithID:options:pid:error:, NSLocalizedFailureReason=The system shell (SpringBoard:2230) probably crashed.})
+2026-12-27 11:13:48.463 xcodebuild[3116:14514] [MT] IDELaunchReport: 2a0b8f9c047dae80:2a0b8f9c047dae80: Finished with error: Simulator device failed to launch com.singrise.app.
+Domain: NSPOSIXErrorDomain
+Code: 64
+Failure Reason: The system shell (SpringBoard:2230) probably crashed.
+User Info: {
+    BSErrorCodeDescription = "host down";
+    DVTErrorCreationDateKey = "2026-12-27 11:13:48 +0000";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    NSLocalizedFailure = "The request to terminate \"com.singrise.app\" failed.";
+    SimCallingSelector = "launchApplicationWithID:options:pid:error:";
+}
+--
+The request to terminate "com.singrise.app" failed. The system shell (SpringBoard:2230) probably crashed.
+Domain: NSPOSIXErrorDomain
+Code: 64
+Failure Reason: The system shell (SpringBoard:2230) probably crashed.
+User Info: {
+    BSErrorCodeDescription = "host down";
+    NSLocalizedFailure = "The request to terminate \"com.singrise.app\" failed.";
+}
+--
+
+2026-12-27 11:13:48.463 xcodebuild[3116:14514] [MT] IDELaunchReport: 2a0b8f9c047dae80:2a0b8f9c047dae80: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "8AE78EEB-4FA1-45F8-B224-9DD122CDDA18";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "26.2 (23C54)";
+    "device_osBuild_monotonic" = 2302005400;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_schemeCommand" = Test;
+    "launchSession_schemeCommand_enum" = 2;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 19103;
+    "operation_errorCode" = 64;
+    "operation_errorDomain" = NSPOSIXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 0;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 0;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator26.5";
+    "sdk_osVersion" = "26.5";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+    "sdk_version_monotonic" = 2305008100;
+}
+<unknown>:0: error: -[SingriseUITests.RingTests testLeavingWithoutSingingRingsAgain] : Failed to get launch progress for <XCUIApplicationImpl: 0x600001739b40 com.singrise.app at /Users/runner/work/singrise-app/singrise-app/build/dd/Build/Products/Debug-iphonesimulator/Singrise.app>: Simulator device failed to launch com.singrise.app. The system shell (SpringBoard:2230) probably crashed. (Underlying Error: The request to terminate "com.singrise.app" failed. The system shell (SpringBoard:2230) probably crashed.)
+    t =   291.37s Tear Down
+Test Case '-[SingriseUITests.RingTests testLeavingWithoutSingingRingsAgain]' failed (293.001 seconds).
+2026-12-27 11:13:50.240247+0000 SingriseUITests-Runner[17097:51010] [Default] Flushing outgoing messages to the IDE with timeout 600.00s
+2026-12-27 11:13:50.254853+0000 SingriseUITests-Runner[17097:78381] [Default] Received confirmation that IDE processed remaining outgoing messages
+2026-12-27 11:13:54.891900+0000 SingriseUITests-Runner[28507:80650] [Default] Running tests...
+2026-12-27 11:13:54.958091+0000 SingriseUITests-Runner[28507:80806] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+    t =      nans Interface orientation changed to Portrait
+
+Restarting after unexpected exit, crash, or test timeout; summary will include totals from previous launches.
+
+2026-12-27 11:13:56.621195+0000 SingriseUITests-Runner[28507:80810] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'Selected tests' started at 2026-12-27 11:13:56.689.
+Test Suite 'SingriseUITests.xctest' started at 2026-12-27 11:13:56.692.
+Test Suite 'SingriseUITests.xctest' passed at 2026-12-27 11:13:56.693.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+Test Suite 'Selected tests' passed at 2026-12-27 11:13:56.694.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.006) seconds
+2026-12-27 11:15:34.830 xcodebuild[3116:14514] [MT] IDETestOperationsObserverDebug: 728.685 elapsed -- Testing started completed.
+2026-12-27 11:15:34.830 xcodebuild[3116:14514] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-27 11:15:34.831 xcodebuild[3116:14514] [MT] IDETestOperationsObserverDebug: 728.685 sec, +728.685 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/singrise-app/singrise-app/build/result.xcresult
+
+Testing failed:
+	Simulator device failed to launch com.singrise.app.
+
+Failing tests:
+	RingTests.testLeavingWithoutSingingRingsAgain()
+
+** TEST EXECUTE FAILED **
+
+Testing started

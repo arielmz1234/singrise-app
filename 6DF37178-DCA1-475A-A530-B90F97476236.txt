@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Target Application 'com.singrise.app'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"sing-now" IN identifiers'
