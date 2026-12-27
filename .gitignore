@@ -1,0 +1,14 @@
+*.xcodeproj/
+DerivedData/
+build/
+.build/
+.swiftpm/
+*.ipa
+*.xcresult
+shots/
+xcuserdata/
+.DS_Store
+App/Info.plist
+__pycache__/
+App/Resources/Songs/*.mp3
+App/Resources/Songs/added.json

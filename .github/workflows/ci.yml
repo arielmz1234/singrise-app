@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.name }}
+    runs-on: macos-26
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: looks
+            core: true
+            only: "-only-testing:SingriseTests -only-testing:SingriseUITests/LooksTests"
+          - name: ring-sing
+            only: "-only-testing:SingriseUITests/RingTests/testRingsThenSingingStopsItForGood"
+          - name: ring-again
+            only: "-only-testing:SingriseUITests/RingTests/testLeavingWithoutSingingRingsAgain"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unlock the added songs
+        env:
+          SONG_KEY: ${{ secrets.SONG_KEY }}
+        run: sh tools/unlock-songs.sh
+      - name: Logic tests
+        if: matrix.core
+        run: set -o pipefail; swift test --package-path Packages/SingCore 2>&1 | tail -60
+      - name: Build
+        run: |
+          xcodebuild -version
+          brew install xcodegen >/dev/null
+          xcodegen generate
+          xcodebuild build-for-testing -project Singrise.xcodeproj -scheme Singrise \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/dd ONLY_ACTIVE_ARCH=YES ARCHS=arm64 \
+            CODE_SIGNING_ALLOWED=NO > build-log.txt 2>&1 || { grep -E "error:" build-log.txt | sort -u | head -80; tail -15 build-log.txt; exit 1; }
+          grep -E "warning: " build-log.txt | grep -E "App/|Packages/" | sort -u | head -30 || true
+      - name: Test on a simulated iPhone
+        run: |
+          set -o pipefail
+          id=$(xcrun simctl list devices available -j | jq -r '[.devices | to_entries[] | select(.key | test("iOS-2[6-9]")) | .value[] | select(.name | test("^iPhone 1[67]( Pro)?$"))] | last | .udid')
+          echo "Simulator $id"; xcrun simctl list devices | grep "$id"
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" >/dev/null
+          xcodebuild test-without-building -project Singrise.xcodeproj -scheme Singrise -derivedDataPath build/dd \
+            -destination "id=$id" -resultBundlePath build/result.xcresult ${{ matrix.only }} 2>&1 | tee test-log.txt | grep -E "Test (Case|run|Suite)|✔|✘|error:|failed|TEST" | head -120
+      - name: Collect the screenshots
+        if: always()
+        run: |
+          mkdir -p shots
+          xcrun xcresulttool export attachments --path build/result.xcresult --output-path shots || true
+          cp test-log.txt shots/ 2>/dev/null || true
+          xcrun simctl spawn booted log show --last 25m --style compact --predicate 'process == "Singrise" AND subsystem == "com.singrise.app" OR subsystem CONTAINS[c] "alarm" OR process CONTAINS[c] "alarm" OR (eventMessage CONTAINS[c] "com.singrise.app" AND eventMessage CONTAINS[c] "alarm")' 2>/dev/null | tail -4000 > shots/alarm-log.txt || true
+          for f in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -4); do head -c 400000 "$f" > "shots/crash-$(basename "$f" .ips).txt"; done; true
+      - name: What iOS really rang
+        if: always() && startsWith(matrix.name, 'ring')
+        run: python3 tools/check_rings.py ${{ matrix.name }} shots/alarm-log.txt
+      # GitHub's file storage is shared by the whole account and can be full, so results go to a
+      # branch of their own, replaced on every run.
+      - name: Save them to the branch results/${{ matrix.name }}
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          # Anyone can see these branches, so no recordings of the songs.
+          rm -f shots/*.mp4 shots/*.mov shots/*.m4a shots/*.mp3 shots/*.caf shots/*.wav
+          (cd shots && for f in *.png; do [ -e "$f" ] && sips -Z 1300 -s format jpeg -s formatOptions 70 "$f" --out "${f%.png}.jpg" >/dev/null && rm "$f"; done; true)
+          sh tools/save-results.sh shots "results/${{ matrix.name }}"
+
+  ipa:
+    name: Build for a real iPhone
+    runs-on: macos-26
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unlock the added songs
+        env:
+          SONG_KEY: ${{ secrets.SONG_KEY }}
+        run: sh tools/unlock-songs.sh
+      - name: Build
+        run: |
+          brew install xcodegen >/dev/null
+          xcodegen generate
+          xcodebuild archive -project Singrise.xcodeproj -scheme Singrise -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/Singrise.xcarchive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" > build-log.txt 2>&1 || { grep -E "error:" build-log.txt | sort -u | head -80; tail -15 build-log.txt; exit 1; }
+          ls build/Singrise.xcarchive/Products/Applications/Singrise.app | grep -E "mp3|m4a|json"

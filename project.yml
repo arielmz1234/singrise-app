@@ -1,0 +1,76 @@
+name: Singrise
+options:
+  bundleIdPrefix: com.singrise
+  deploymentTarget:
+    iOS: "26.1"
+  developmentLanguage: en
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+packages:
+  SingCore:
+    path: Packages/SingCore
+targets:
+  Singrise:
+    type: application
+    platform: iOS
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+    dependencies:
+      - package: SingCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.singrise.app
+        PRODUCT_NAME: Singrise
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Has to be here: XcodeGen's own iPhone-and-iPad default for apps beats a project-wide one.
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Singrise
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen:
+          UIColorName: Night
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Dark
+        UIBackgroundModes: [audio]
+        LSSupportsOpeningDocumentsInPlace: false
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Song
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.mp3, public.mpeg-4-audio, com.microsoft.waveform-audio, public.audio]
+        ITSAppUsesNonExemptEncryption: false
+        NSAlarmKitUsageDescription: "Singrise rings at the times you set, even in silent mode, until you sing."
+        NSMicrophoneUsageDescription: "Singrise listens while it's your turn to sing, to know when to stop the alarm, and records the sound for the video you can share afterwards."
+        NSSpeechRecognitionUsageDescription: "Singrise checks that you're singing the right words. For some languages Apple does this on its servers."
+        NSCameraUsageDescription: "Singrise films you while you sing, so you can share the video. It stays on your iPhone unless you share it."
+        NSPhotoLibraryAddUsageDescription: "Singrise saves your singing video to Photos only when you choose Save Video."
+  SingriseTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [AppTests]
+    dependencies:
+      - target: Singrise
+  SingriseUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Singrise
+schemes:
+  Singrise:
+    build:
+      targets:
+        Singrise: all
+    test:
+      targets: [SingriseTests, SingriseUITests]

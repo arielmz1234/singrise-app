@@ -1,0 +1,206 @@
+[
+ {
+  "slug": "are-you-sleeping",
+  "title": "Are You Sleeping?",
+  "artist": "Singrise",
+  "duration": 39.64,
+  "partCount": 4,
+  "lines": [
+   {
+    "text": "Are you sleeping, are you sleeping",
+    "time": 4.07
+   },
+   {
+    "text": "Brother John, Brother John",
+    "time": 8.14
+   },
+   {
+    "text": "Morning bells are ringing, morning bells are ringing",
+    "time": 12.2
+   },
+   {
+    "text": "Ding, ding, dong, ding, ding, dong",
+    "time": 16.27
+   },
+   {
+    "text": "Are you sleeping, are you sleeping",
+    "time": 20.34
+   },
+   {
+    "text": "Brother John, Brother John",
+    "time": 24.41
+   },
+   {
+    "text": "Morning bells are ringing, morning bells are ringing",
+    "time": 28.47
+   },
+   {
+    "text": "Ding, ding, dong, ding, ding, dong",
+    "time": 32.54
+   }
+  ]
+ },
+ {
+  "slug": "good-morning",
+  "title": "Good Morning to All",
+  "artist": "Singrise",
+  "duration": 37.82,
+  "partCount": 4,
+  "lines": [
+   {
+    "text": "Good morning to you",
+    "time": 2.27
+   },
+   {
+    "text": "Good morning to you",
+    "time": 5.0
+   },
+   {
+    "text": "Good morning, dear children",
+    "time": 7.73
+   },
+   {
+    "text": "Good morning to all",
+    "time": 10.45
+   },
+   {
+    "text": "Good morning to you",
+    "time": 13.18
+   },
+   {
+    "text": "Good morning to you",
+    "time": 15.91
+   },
+   {
+    "text": "Good morning, dear children",
+    "time": 18.64
+   },
+   {
+    "text": "Good morning to all",
+    "time": 21.36
+   },
+   {
+    "text": "Good morning to you",
+    "time": 24.09
+   },
+   {
+    "text": "Good morning to you",
+    "time": 26.82
+   },
+   {
+    "text": "Good morning, dear children",
+    "time": 29.55
+   },
+   {
+    "text": "Good morning to all",
+    "time": 32.27
+   }
+  ]
+ },
+ {
+  "slug": "row-your-boat",
+  "title": "Row, Row, Row Your Boat",
+  "artist": "Singrise",
+  "duration": 29.93,
+  "partCount": 4,
+  "lines": [
+   {
+    "text": "Row, row, row your boat",
+    "time": 2.14
+   },
+   {
+    "text": "Gently down the stream",
+    "time": 4.29
+   },
+   {
+    "text": "Merrily, merrily, merrily, merrily",
+    "time": 6.43
+   },
+   {
+    "text": "Life is but a dream",
+    "time": 8.57
+   },
+   {
+    "text": "Row, row, row your boat",
+    "time": 10.71
+   },
+   {
+    "text": "Gently down the stream",
+    "time": 12.86
+   },
+   {
+    "text": "Merrily, merrily, merrily, merrily",
+    "time": 15.0
+   },
+   {
+    "text": "Life is but a dream",
+    "time": 17.14
+   },
+   {
+    "text": "Row, row, row your boat",
+    "time": 19.29
+   },
+   {
+    "text": "Gently down the stream",
+    "time": 21.43
+   },
+   {
+    "text": "Merrily, merrily, merrily, merrily",
+    "time": 23.57
+   },
+   {
+    "text": "Life is but a dream",
+    "time": 25.71
+   }
+  ]
+ },
+ {
+  "slug": "saints",
+  "title": "When the Saints Go Marching In",
+  "artist": "Singrise",
+  "duration": 45.21,
+  "partCount": 5,
+  "lines": [
+   {
+    "text": "Oh, when the saints",
+    "time": 1.58
+   },
+   {
+    "text": "Go marching in",
+    "time": 4.11
+   },
+   {
+    "text": "Oh, when the saints go marching in",
+    "time": 6.63
+   },
+   {
+    "text": "Oh Lord, I want to be in that number",
+    "time": 11.68
+   },
+   {
+    "text": "When the saints go marching in",
+    "time": 17.05
+   },
+   {
+    "text": "Oh, when the saints",
+    "time": 21.79
+   },
+   {
+    "text": "Go marching in",
+    "time": 24.32
+   },
+   {
+    "text": "Oh, when the saints go marching in",
+    "time": 26.84
+   },
+   {
+    "text": "Oh Lord, I want to be in that number",
+    "time": 31.89
+   },
+   {
+    "text": "When the saints go marching in",
+    "time": 37.26
+   }
+  ]
+ }
+]

@@ -1,0 +1,91 @@
+name: Send to TestFlight
+
+# Started by hand. Needs four repository secrets, and takes two more; TESTFLIGHT.md says where they come from.
+on:
+  workflow_dispatch:
+
+jobs:
+  upload:
+    runs-on: macos-26
+    timeout-minutes: 30
+    env:
+      TEAM: ${{ secrets.APPLE_TEAM_ID }}
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER: ${{ secrets.ASC_ISSUER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unlock the added songs
+        env:
+          SONG_KEY: ${{ secrets.SONG_KEY }}
+        run: sh tools/unlock-songs.sh
+      - name: Check the secrets are there
+        env:
+          P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          for v in TEAM KEY_ID ISSUER P8; do [ -n "${!v}" ] || { echo "::error::Missing secret for $v. See TESTFLIGHT.md"; exit 1; }; done
+          mkdir -p "$RUNNER_TEMP/key"
+          printf '%s' "$P8" > "$RUNNER_TEMP/key/AuthKey.p8"
+      # A saved certificate. Without it Xcode makes a new one on every fresh
+      # Mac, which fills Apple's limit after a few uploads.
+      - name: Signing certificate
+        env:
+          P12: ${{ secrets.CI_SIGNING_P12 }}
+          P12_PASSWORD: ${{ secrets.CI_SIGNING_PASSWORD }}
+        run: |
+          [ -n "$P12" ] || { echo "::warning::No saved certificate, so Xcode makes a new one for this upload."; exit 0; }
+          kc="$RUNNER_TEMP/ci.keychain-db"; kp=$(openssl rand -hex 16)
+          security create-keychain -p "$kp" "$kc"
+          security set-keychain-settings -lut 21600 "$kc"
+          security unlock-keychain -p "$kp" "$kc"
+          printf '%s' "$P12" | base64 --decode > "$RUNNER_TEMP/ci.p12"
+          security import "$RUNNER_TEMP/ci.p12" -k "$kc" -P "$P12_PASSWORD" -T /usr/bin/codesign -T /usr/bin/security
+          rm -f "$RUNNER_TEMP/ci.p12"
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$kp" "$kc" >/dev/null
+          security list-keychains -d user -s "$kc" $(security list-keychains -d user | tr -d '"')
+      - name: Newest released Xcode
+        run: |
+          x=$(ls -d /Applications/Xcode_*.app | grep -E '/Xcode_[0-9.]+\.app$' | sed -E 's#.*/Xcode_([0-9.]+)\.app#\1#' | sort -V | tail -1)
+          [ -n "$x" ] && sudo xcode-select -s "/Applications/Xcode_$x.app"
+          xcodebuild -version
+      - name: Build and upload
+        run: |
+          brew install xcodegen >/dev/null
+          xcodegen generate
+          auth=(-allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/key/AuthKey.p8" -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER")
+          # Builds 1 to 3 were sent from the earlier project.
+          archive() {
+            rm -rf build/Singrise.xcarchive
+            xcodebuild archive -project Singrise.xcodeproj -scheme Singrise -configuration Release \
+              -destination 'generic/platform=iOS' -archivePath build/Singrise.xcarchive \
+              CURRENT_PROJECT_VERSION="$((GITHUB_RUN_NUMBER + 3))" "$@" > build-log.txt 2>&1 || { grep -E "error:" build-log.txt | sort -u | head -40; tail -20 build-log.txt; exit 1; }
+          }
+          # Unsigned here and signed by Apple's cloud while uploading, so this doesn't leave a new
+          # certificate on the account every time.
+          archive CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+          family=$(plutil -extract UIDeviceFamily json -o - build/Singrise.xcarchive/Products/Applications/Singrise.app/Info.plist)
+          echo "Device family: $family"
+          [ "$family" = "[1]" ] || { echo "::error::The app isn't iPhone only"; exit 1; }
+          cat > options.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+          <key>method</key><string>app-store-connect</string>
+          <key>destination</key><string>upload</string>
+          <key>teamID</key><string>$TEAM</string>
+          <key>signingStyle</key><string>automatic</string>
+          </dict></plist>
+          EOF
+          send() { xcodebuild -exportArchive -archivePath build/Singrise.xcarchive -exportOptionsPlist options.plist -exportPath build/out "${auth[@]}" 2>&1 | tee export-log.txt; }
+          set -o pipefail
+          if ! send; then
+            # Only signing trouble is worth a second go; anything else would fail the same way.
+            grep -qiE "sign|provisioning|entitlement|certificate" export-log.txt || exit 1
+            echo "::warning::Signing while uploading didn't work, so signing first."
+            archive "${auth[@]}" DEVELOPMENT_TEAM="$TEAM"
+            send
+          fi
+      - name: Remove the key
+        if: always()
+        run: |
+          rm -rf "$RUNNER_TEMP/key"
+          security delete-keychain "$RUNNER_TEMP/ci.keychain-db" || true
