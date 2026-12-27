@@ -7,6 +7,7 @@ struct ShareView: View {
     var video: URL
     var done: () -> Void
     @State private var isLoud = false
+    @State private var hasSettled = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -34,6 +35,12 @@ struct ShareView: View {
         .padding(.vertical, 12)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Theme.night)
+        // While it slides up, a tap meant for Share can land on Not now, and the video is gone.
+        .allowsHitTesting(hasSettled)
+        .task {
+            try? await Task.sleep(for: .milliseconds(700))
+            hasSettled = true
+        }
     }
 }
 

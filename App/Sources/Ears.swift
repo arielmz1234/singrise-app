@@ -11,19 +11,21 @@ protocol Listening: AnyObject {
     /// Raw sound for the video, on the audio thread.
     var onSound: (@Sendable (AVAudioPCMBuffer, AVAudioTime) -> Void)? { get set }
     var isOpen: Bool { get }
-    /// Gets ready for one turn, with the song that will play behind it.
-    func open(playing backing: Backing) throws
+    /// Whether the microphone is really sending sound, and not just switched on.
+    var isAlive: Bool { get }
+    func open() throws
     func close()
-    /// Starts listening, and the song at `seconds`. Returns when the song starts on the phone's
-    /// clock, or nil if it can't play behind the singer.
-    func startTurn(lines: [String], songAt seconds: Double) -> CMTime?
+    /// While the song plays at full volume, notes how loudly the microphone picks it up.
+    func measureSong(_ on: Bool)
+    /// Starts listening. Returns how loud the song may play behind the singer, 0 to 1.
+    func startTurn(lines: [String], withSong: Bool) -> Float
     func endTurn()
-    func fadeSong()
 }
 
-/// The microphone and Apple's speech recognition. The song plays through the same engine as the
-/// microphone, so iOS can take it out of what the microphone hears, as it does in phone calls.
-/// Otherwise the singer on the recording would sing the alarm off.
+/// The microphone and Apple's speech recognition. The microphone is on the whole time and used
+/// plainly: iOS's echo removal (voice processing) left it dead on a real iPhone. The song behind
+/// the singer comes from the ordinary player instead, so quietly that anything as soft as the song
+/// can be ignored. Otherwise the singer on the recording would sing the alarm off.
 final class Ears: Listening, @unchecked Sendable {
     var onHeard: (@MainActor (String) -> Void)?
     var onLevel: (@MainActor (Float) -> Void)?
@@ -31,49 +33,36 @@ final class Ears: Listening, @unchecked Sendable {
     var onSound: (@Sendable (AVAudioPCMBuffer, AVAudioTime) -> Void)?
 
     private var engine: AVAudioEngine?
-    private var backing: Backing?
-    private var songFile: AVAudioFile?
-    private var songNode: AVAudioPlayerNode?
-    private static let songVolume: Float = 0.35
-    /// Whatever is left of the song after iOS removed it is quieter than this, and isn't listened to.
-    private static let echoFloor: Float = -50
-    private var gated = false
-    private var lastVoice = Date.distantPast
+    /// How loudly the song may reach the microphone during a turn, in dB. A voice is well above it.
+    private static let songLevel: Float = -40
     private let lock = NSLock()
+    // Shared with the audio thread, behind the lock.
     private var request: SFSpeechAudioBufferRecognitionRequest?
+    private var floor: Float?
+    private var lastVoice = Date.distantPast
+    private var lastSound = Date.distantPast
+    private var isMeasuring = false
+    private var songLevels: [Float] = []
+
     private var task: SFSpeechRecognitionTask?
     private var recognizer: SFSpeechRecognizer?
     private var turn = 0
 
     var isOpen: Bool { engine?.isRunning ?? false }
+    var isAlive: Bool { isOpen && lock.withLock { Date.now.timeIntervalSince(lastSound) < 1 } }
 
-    func open(playing backing: Backing) throws {
-        do { try open(backing) } catch { try open(nil) }
-    }
-
-    /// Without echo removal the song stays silent while someone sings.
-    private func open(_ backing: Backing?) throws {
+    func open() throws {
         close()
         let engine = AVAudioEngine()
         self.engine = engine
         let input = engine.inputNode
-        if let backing {
-            // Has to come before anything else touches the engine.
-            try input.setVoiceProcessingEnabled(true)
-            let file = try AVAudioFile(forReading: backing.file), node = AVAudioPlayerNode()
-            engine.attach(node)
-            engine.connect(node, to: engine.mainMixerNode, format: file.processingFormat)
-            (self.backing, songFile, songNode) = (backing, file, node)
-        }
-        gated = backing != nil
         let format = input.outputFormat(forBus: 0)
         guard format.sampleRate > 0, format.channelCount > 0 else {
             throw SongImport.Failure(errorDescription: "The microphone isn't available.")
         }
         input.installTap(onBus: 0, bufferSize: 2048, format: format) { [weak self] buffer, time in
-            guard let self, let voice = Self.mono(buffer) else { return }
-            onSound?(voice, time)
-            take(voice)
+            self?.onSound?(buffer, time)
+            self?.take(buffer)
         }
         engine.prepare()
         try engine.start()
@@ -81,77 +70,62 @@ final class Ears: Listening, @unchecked Sendable {
 
     func close() {
         endTurn()
-        songNode?.stop()
         engine?.inputNode.removeTap(onBus: 0)
         engine?.stop()
-        (engine, backing, songFile, songNode) = (nil, nil, nil, nil)
+        engine = nil
     }
 
-    /// Echo removal can hand over several channels; the first one is the voice.
-    private static func mono(_ buffer: AVAudioPCMBuffer) -> AVAudioPCMBuffer? {
-        if buffer.format.channelCount == 1 { return buffer }
-        guard let from = buffer.floatChannelData?[0], buffer.frameLength > 0, !buffer.format.isInterleaved,
-              let format = AVAudioFormat(standardFormatWithSampleRate: buffer.format.sampleRate, channels: 1),
-              let out = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: buffer.frameLength) else { return nil }
-        out.frameLength = buffer.frameLength
-        out.floatChannelData![0].update(from: from, count: Int(buffer.frameLength))
-        return out
-    }
-
-    private func startSong(at seconds: Double) -> CMTime? {
-        guard let backing, let songFile, let songNode, isOpen else { return nil }
-        let rate = songFile.processingFormat.sampleRate
-        func frame(_ s: Double) -> AVAudioFramePosition { min(max(0, AVAudioFramePosition(s * rate)), songFile.length) }
-        let start = frame(backing.from), end = frame(backing.to)
-        guard end - start > AVAudioFramePosition(rate) else { return nil }
-        // Round and round for longer than a turn can last.
-        var from = min(max(start, frame(seconds)), end - 1), queued = 0.0
-        while queued < 60 {
-            songNode.scheduleSegment(songFile, startingFrame: from, frameCount: AVAudioFrameCount(end - from), at: nil, completionHandler: nil)
-            queued += Double(end - from) / rate
-            from = start
-        }
-        let at = mach_absolute_time() + AVAudioTime.hostTime(forSeconds: 0.15)
-        songNode.volume = Self.songVolume
-        songNode.play(at: AVAudioTime(hostTime: at))
-        return CMClockMakeHostTimeFromSystemUnits(at)
-    }
-
-    func fadeSong() {
-        guard let node = songNode else { return }
-        Task { @MainActor in
-            for step in (0..<15).reversed() {
-                node.volume = Self.songVolume * Float(step) / 15
-                try? await Task.sleep(for: .milliseconds(60))
-            }
+    func measureSong(_ on: Bool) {
+        lock.withLock {
+            isMeasuring = on
+            if on { songLevels = [] }
         }
     }
 
     private func take(_ buffer: AVAudioPCMBuffer) {
-        lock.lock()
-        let request = request
-        lock.unlock()
-        guard let request, let data = buffer.floatChannelData?[0], buffer.frameLength > 0 else { return }
+        guard let data = buffer.floatChannelData?[0], buffer.frameLength > 0 else { return }
         var sum: Float = 0
         for i in 0..<Int(buffer.frameLength) { sum += data[i] * data[i] }
         let db = 10 * log10(max(sum / Float(buffer.frameLength), 1e-9))
-        if gated {
-            if db > Self.echoFloor { lastVoice = .now }
-            if Date.now.timeIntervalSince(lastVoice) > 0.7 {
-                // The video keeps its own copy, so this only silences what's listened to.
-                for i in 0..<Int(buffer.frameLength) { data[i] = 0 }
+        lock.lock()
+        // A dead microphone can keep sending perfect silence.
+        if sum > 0 { lastSound = .now }
+        if isMeasuring, songLevels.count < 600 { songLevels.append(db) }
+        var isSong = false
+        if let floor {
+            if db > floor { lastVoice = .now }
+            isSong = Date.now.timeIntervalSince(lastVoice) > 0.7
+        }
+        let request = request
+        lock.unlock()
+        guard let request else { return }
+        if isSong {
+            // The video took its own copy, so this only silences what's listened to.
+            for c in 0..<Int(buffer.format.channelCount) {
+                for i in 0..<Int(buffer.frameLength) { buffer.floatChannelData![c][i] = 0 }
             }
         }
         request.append(buffer)
         // -55 dB is a quiet room, -15 dB is belting it out.
-        let level = min(1, max(0, (db + 55) / 40))
+        let level = isSong ? 0 : min(1, max(0, (db + 55) / 40))
         DispatchQueue.main.async { [weak self] in MainActor.assumeIsolated { self?.onLevel?(level) } }
     }
 
-    func startTurn(lines: [String], songAt seconds: Double) -> CMTime? {
+    func startTurn(lines: [String], withSong: Bool) -> Float {
         endTurn()
+        var volume: Float = 0
+        lock.withLock {
+            floor = nil
+            lastVoice = .distantPast
+            guard withSong else { return }
+            let levels = songLevels.sorted()
+            // Nearly the loudest it got. Without enough to go by, assume the speaker is loud.
+            let loud = levels.count >= 20 ? levels[levels.count * 9 / 10] : -18
+            volume = min(0.3, max(0.06, pow(10, (Self.songLevel - loud) / 20)))
+            floor = min(-30, max(-36, loud + 20 * log10(volume) + 4))
+        }
         listen(for: lines)
-        return startSong(at: seconds)
+        return volume
     }
 
     private func listen(for lines: [String]) {

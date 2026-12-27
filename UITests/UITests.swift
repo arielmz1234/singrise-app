@@ -111,6 +111,8 @@ final class LooksTests: SingriseUITest {
     }
 
     private func shareMenuOffersAVideo(_ name: String) {
+        // The buttons wait until the screen has slid in.
+        sleep(2)
         app.buttons["share"].tap()
         let save = app.descendants(matching: .any).matching(NSPredicate(format: "label == 'Save Video'")).firstMatch
         let offered = save.waitForExistence(timeout: 25)

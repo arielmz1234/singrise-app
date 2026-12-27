@@ -86,11 +86,13 @@ final class FakeEars: Listening {
 
     private(set) var isOpen = false
 
-    func open(playing backing: Backing) throws { isOpen = true }
-    func close() { endTurn(); isOpen = false }
-    func fadeSong() {}
+    var isAlive: Bool { isOpen }
 
-    func startTurn(lines: [String], songAt seconds: Double) -> CMTime? {
+    func open() throws { isOpen = true }
+    func close() { endTurn(); isOpen = false }
+    func measureSong(_ on: Bool) {}
+
+    func startTurn(lines: [String], withSong: Bool) -> Float {
         singing = Task { @MainActor [weak self] in
             var text = ""
             let sung = Demo.isMumbling ? lines.dropLast() + [String](repeating: "hmblr brmhl", count: 8) : lines
@@ -102,7 +104,7 @@ final class FakeEars: Listening {
                 self?.onHeard?(text)
             }
         }
-        return CMClockGetHostTimeClock().time
+        return withSong ? 0.1 : 0
     }
 
     func endTurn() { singing?.cancel() }

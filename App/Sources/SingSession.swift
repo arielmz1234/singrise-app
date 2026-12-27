@@ -40,6 +40,10 @@ final class SingSession {
     @ObservationIgnored private var sungSince: TimeInterval = 0
     @ObservationIgnored private var lastLevel = Date.distantPast
     @ObservationIgnored private var deaf = false
+    /// Whether the song plays behind the singer; off once it seems to be in the way.
+    @ObservationIgnored private var playsBehind = true
+    @ObservationIgnored private var heardWords = false
+    @ObservationIgnored private var songMoved = Date.now
     @ObservationIgnored private var failures = 0
     @ObservationIgnored private var running = false
 
@@ -143,14 +147,21 @@ final class SingSession {
             try? session.setCategory(.playback)
             try? session.setActive(true)
         }
-        if ears is Ears, !Access.micOK || !Access.speechOK { cannotListen() }
+        guard !(ears is Ears) || (Access.micOK && Access.speechOK) else { return cannotListen() }
+        do { try ears.open() } catch { cannotListen() }
     }
 
-    /// Headphones going in or out can stop the microphone in the middle of a turn.
+    /// iOS switches the microphone off when headphones go in or out, for one.
     private func soundChanged() {
-        guard running, phase == .turn, !ears.isOpen else { return }
+        guard running, phase != .won, !deaf, !ears.isOpen else { return }
+        if phase == .turn { return micDied() }
+        try? ears.open()
+        if phase == .song { ears.measureSong(true) }
+    }
+
+    private func micDied() {
         failures += 1
-        if failures >= 3 { cannotListen() } else { playSong() }
+        if failures >= 3 { cannotListen() } else { recover() }
     }
 
     private func recover() {
@@ -176,15 +187,16 @@ final class SingSession {
 
     private func playSong() {
         guard running else { return }
-        ears.close()
+        ears.endTurn()
         recorder?.endTurn()
         level = 0
         if player == nil {
             player = try? AVAudioPlayer(contentsOf: Files.audio(ring.song))
             player?.currentTime = ring.song.start
         }
-        player?.volume = 1
+        player?.setVolume(1, fadeDuration: 0)
         player?.play()
+        ears.measureSong(true)
         enter(.song)
     }
 
@@ -192,15 +204,9 @@ final class SingSession {
         guard phase == .song, !deaf else { return }
         hint = nil
         enter(.countdown(3))
-        player?.setVolume(0, fadeDuration: 1.8)
+        ears.measureSong(false)
+        player?.setVolume(0, fadeDuration: 2.2)
         tap(.light)
-    }
-
-    /// Switches from loud music to listening while the countdown is still on.
-    private func openEars() {
-        player?.pause()
-        player?.currentTime = ring.song.start
-        do { try ears.open(playing: backing) } catch { cannotListen() }
     }
 
     /// From the top, or from the line you got stuck on.
@@ -219,15 +225,36 @@ final class SingSession {
         enter(.turn)
         drawWords()
         camera?.levelVideo()
+        heardWords = false
         let from = turnStart
-        let songStart = ears.startTurn(lines: matcher.lines.filter { !$0.done }.map(\.text), songAt: from)
-        recorder?.beginTurn(songStart: songStart, songAt: from - backing.from)
+        let volume = ears.startTurn(lines: matcher.lines.filter { !$0.done }.map(\.text), withSong: playsBehind)
+        // The video always gets the song, also when it has to be silent in the room.
+        recorder?.beginTurn(songStart: playBehind(from: from, volume: volume), songAt: from - backing.from)
         #if DEBUG
         if camera == nil, let recorder { Demo.film(into: recorder) }
         #endif
     }
 
+    /// Plays the song quietly from `seconds`, and returns when that is heard on the phone's clock.
+    private func playBehind(from seconds: Double, volume: Float) -> CMTime {
+        songMoved = .now
+        var delay = 0.0
+        if let player {
+            player.pause()
+            player.currentTime = seconds
+            player.setVolume(volume, fadeDuration: 0)
+            if volume > 0 {
+                delay = 0.1
+                player.play(atTime: player.deviceCurrentTime + delay)
+                delay += AVAudioSession.sharedInstance().outputLatency
+            }
+        }
+        return CMClockGetHostTimeClock().time + CMTime(seconds: delay, preferredTimescale: 48_000)
+    }
+
     private func endTurn() {
+        // Not a single word: maybe the song is in the way, so the next turn is without it.
+        if !heardWords { playsBehind = false }
         hint = loudest < 0.35 ? "I can barely hear you. Louder!" : "Keep going, you're not done yet."
         if turns >= 4 { canGiveUp = true }
         playSong()
@@ -255,10 +282,13 @@ final class SingSession {
             if left <= 0 { startTurn() } else if left != n {
                 phase = .countdown(left)
                 tap(.light)
-                if left == 1 { openEars() }
             }
         case .turn:
             level *= 0.93
+            if inPhase > 1.5, !ears.isAlive { return micDied() }
+            if playsBehind, let player, now.timeIntervalSince(songMoved) > 1, !player.isPlaying || player.currentTime >= backing.to {
+                recorder?.songRestarted(at: playBehind(from: backing.from, volume: player.volume))
+            }
             // They sang to the end and the phone missed a line: that's not theirs to fix.
             if matcher.isNearlyDone, now.timeIntervalSince(lastWord) > 2.5, sungSince > 2 || matcher.lines.last?.done == true { return win() }
             if now.timeIntervalSince(lastWord) > quietLimit || inPhase > Self.turnLimit { endTurn() }
@@ -278,6 +308,7 @@ final class SingSession {
     private func heard(_ text: String) {
         guard phase == .turn else { return }
         failures = 0
+        heardWords = true
         let done = matcher.lines.filter(\.done).count
         if matcher.hear(text) {
             lastWord = .now
@@ -305,8 +336,7 @@ final class SingSession {
 
     private func win() {
         ears.endTurn()
-        player?.stop()
-        ears.fadeSong()
+        player?.setVolume(0, fadeDuration: 0.9)
         recorder?.fadeSong()
         withAnimation(.spring(duration: 0.6)) { enter(.won) }
         UINotificationFeedbackGenerator().notificationOccurred(.success)
@@ -316,13 +346,17 @@ final class SingSession {
 
     /// Lets the camera run a moment longer, for the smile at the end.
     private func makeVideo() {
-        guard let recorder, !gaveUp else { return ears.close() }
+        guard let recorder, !gaveUp else {
+            player?.stop()
+            return ears.close()
+        }
         isMakingVideo = true
         Task {
             try? await Task.sleep(for: .seconds(1.2))
             recorder.endTurn()
             let made = await recorder.finish()
             camera?.stop()
+            player?.stop()
             ears.close()
             guard running else {
                 if let made { try? FileManager.default.removeItem(at: made) }

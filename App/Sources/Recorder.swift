@@ -70,6 +70,11 @@ final class Recorder: @unchecked Sendable {
         }
     }
 
+    /// The song went back to its start behind the singer.
+    func songRestarted(at start: CMTime) {
+        queue.async { [self] in (songStart, songFrom, songAt) = (start, 0, nil) }
+    }
+
     func endTurn() {
         queue.async { [self] in isOn = false }
     }
